@@ -1,0 +1,22 @@
+<div>
+  <h3>Top Mech</h3>
+  <div class="controls" style="display:grid;grid-template-columns: 1r 1r 1r;">
+    <div><button [class]="pumpClass" (click)="pumpClass = ''">Pump</button></div>
+    <div><button (click)="pump1Plus()">Pump+</button></div>
+    <div><button (click)="pump1Minus()">Pump-</button></div>
+  </div>
+  <div class="container">
+    <div class="grid">
+      <div class="gridcell">
+        <app-water-tank #tank1 ></app-water-tank>
+     </div>
+      <div class="gridcell">
+        <app-pump id="pump1" #pump1Element [pumpLevel]="pump1Level" (tick)="onPumpTick($event)"></app-pump>
+      </div>
+      <div class="gridcell"></div>
+      <div class="gridcell">
+        <app-water-tank #tank2 id="tank2"></app-water-tank>
+      </div>
+    </div>
+  </div>
+</div>

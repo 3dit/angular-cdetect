@@ -1,0 +1,41 @@
+:host {
+    display:flex;
+}
+
+.container {
+    background-color:gray;
+    padding:10px;
+}
+
+.controls {
+    display:grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    padding:10px
+}
+
+.pumpon {
+    background-color:black;
+    color:white;
+}
+
+.grid {
+    padding:0;
+    margin:0;
+    /* width:300px;  Don't want this, because only two cells at 100px * 2 = 200px which means 100px extra width forces cell spacing */
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    row-gap:10px;
+    column-gap: 10px;
+
+    .gridcell {
+        display:flex;
+        width:150px;
+        height:150px;
+        background-color: white;
+        color:black;
+        align-items: center;
+        justify-content: center;;
+    }
+}
+

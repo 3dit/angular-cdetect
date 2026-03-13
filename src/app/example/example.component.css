@@ -1,0 +1,10 @@
+.board {
+  display: grid;
+  grid-column-template: 1fr 1fr 1fr;
+  grid-row-template: 1fr 1fr 1fr;
+}
+
+.cell {
+  width: 200px;
+  height: 200px;
+}
